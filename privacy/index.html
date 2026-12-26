@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — FoyerNote</title>
+  <meta name="description" content="Privacy Policy for FoyerNote (com.kalifutura.foyernote), an offline stage and show journal app by kalifutura.">
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    :root {
+      --bg-paper: #FAF8F4;
+      --bg-card: #F4F0E8;
+      --text-primary: #25221E;
+      --text-secondary: #5E574E;
+      --text-muted: #847B70;
+      --accent: #6E2F3A;
+      --hairline: rgba(37, 34, 30, 0.14);
+      --hairline-strong: rgba(37, 34, 30, 0.28);
+      --font-serif: "Georgia", "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-paper: #1A1816;
+        --bg-card: #221F1C;
+        --text-primary: #ECE7DF;
+        --text-secondary: #B9B0A4;
+        --text-muted: #8B8276;
+        --accent: #C7828D;
+        --hairline: rgba(236, 231, 223, 0.14);
+        --hairline-strong: rgba(236, 231, 223, 0.28);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-paper);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 28px 22px 72px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--hairline);
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .lang-switch {
+      display: none;
+      border: 1px solid var(--hairline-strong);
+      border-radius: 3px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .js .lang-switch {
+      display: inline-flex;
+    }
+
+    .lang-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 5px 12px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn + .lang-btn {
+      border-left: 1px solid var(--hairline-strong);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background-color: var(--text-primary);
+      color: var(--bg-paper);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    /* Document header */
+    header.doc-header {
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .doc-kicker {
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 1.9rem;
+      line-height: 1.3;
+      letter-spacing: 0.03em;
+      margin: 0 0 14px;
+    }
+
+    .doc-meta {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Summary box */
+    .summary {
+      margin: 28px 0 36px;
+      padding: 18px 20px;
+      background-color: var(--bg-card);
+      border-left: 2px solid var(--accent);
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .summary p {
+      margin: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 24px 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 4px;
+    }
+
+    h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 1.2rem;
+      letter-spacing: 0.02em;
+      margin: 0 0 14px;
+      color: var(--text-primary);
+    }
+
+    .sec-num {
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      padding: 1px 5px;
+      background-color: var(--bg-card);
+      border-radius: 2px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover {
+      opacity: 0.8;
+    }
+
+    /* Definition list for app info */
+    .info-list {
+      margin: 12px 0 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 0.92rem;
+    }
+
+    .info-row dt {
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .info-row dd {
+      color: var(--text-primary);
+      margin: 0;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--hairline-strong);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Language visibility (progressive enhancement: both shown if JS disabled) */
+    .lang-panel + .lang-panel {
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 2px solid var(--hairline-strong);
+    }
+
+    .js .lang-panel + .lang-panel {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .js .lang-panel.is-hidden {
+      display: none;
+    }
+
+    @media (max-width: 560px) {
+      .page {
+        padding: 20px 18px 56px;
+      }
+      h1 {
+        font-size: 1.55rem;
+      }
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Language switch">
+      <div class="brand">
+        <span class="brand-name">FoyerNote</span>
+        <span class="brand-sub">Privacy Policy</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" id="btn-ja" data-lang="ja" aria-pressed="true">日本語</button>
+        <button type="button" class="lang-btn" id="btn-en" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </nav>
+
+    <!-- ==================== JAPANESE ==================== -->
+    <main id="panel-ja" class="lang-panel" lang="ja">
+      <header class="doc-header">
+        <p class="doc-kicker">Document — 01</p>
+        <h1>プライバシーポリシー</h1>
+        <p class="doc-meta">制定日：2026年12月26日 ／ 最終改定日：2026年12月26日</p>
+      </header>
+
+      <div class="summary">
+        <p>「FoyerNote」（以下「本アプリ」）は、完全オフラインで動作する鑑賞記録・予定管理アプリです。ユーザー登録やログインは不要であり、個人情報・利用状況・記録データを外部サーバーへ送信したり、開発者や第三者が収集・共有したりすることは一切ありません。</p>
+      </div>
+
+      <section>
+        <h2><span class="sec-num">01</span>基本方針（データ収集を行わないこと）</h2>
+        <p>開発者（kalifutura）は、本アプリを通じてユーザーの個人情報、端末識別子、位置情報、クラッシュログ、利用統計その他のいかなるデータも収集・取得・保存・第三者提供いたしません。</p>
+        <ul>
+          <li>アカウント登録およびログイン機能はありません。</li>
+          <li>広告配信SDK、アクセス解析ツール、外部トラッキングライブラリは一切組み込んでいません。</li>
+          <li>本アプリ自体からインターネットや外部サーバーへ記録データを送信する機能はありません。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">02</span>端末内に保存されるデータ</h2>
+        <p>本アプリで入力・登録された以下のデータは、すべてご利用の端末内ストレージ（アプリ専用領域）にのみ保存されます。開発者がこれらの内容にアクセスすることはできません。</p>
+        <ul>
+          <li><strong>鑑賞予定・記録データ：</strong>作品名、会場名、日時、座席、感想メモ、チケット関連情報（発券番号・期限・保管場所等）などのデータベース情報</li>
+          <li><strong>添付写真：</strong>ユーザーが本アプリ内で選択・登録した写真ファイル（アプリ専用領域にコピーして保持）</li>
+          <li><strong>表示・アプリ設定：</strong>テーマカラー、外観モード、一覧サムネイル表示のON/OFFなどの設定値</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">03</span>OSの自動バックアップと機種変更時の移行</h2>
+        <p>Android OSの自動バックアップ機能について、本アプリでは以下のルールを設定しています。</p>
+        <ul>
+          <li><strong>クラウド自動バックアップからの除外：</strong>観劇・鑑賞記録のデータベースおよびアプリ内保存写真は、Googleドライブ等のクラウド自動バックアップの対象外としています。</li>
+          <li><strong>端末間の直接データ転送：</strong>機種変更時などの端末間直接転送（Device-to-Device Transfer）に限り、OS標準の移行機能によるデータ引き継ぎを許可しています。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">04</span>手動バックアップおよびCSV書き出し</h2>
+        <p>ユーザー自身の操作により、端末内データをファイルとして書き出し・復元することができます。</p>
+        <ul>
+          <li><strong>専用バックアップ形式（<code>.foyernote</code>）：</strong>鑑賞記録およびマスタ情報をGZIP圧縮したUTF-8 JSON形式で書き出します。書き出し時にユーザーが任意でパスワードを設定した場合、PBKDF2WithHmacSHA256（120,000回反復）による鍵導出およびAES-256-GCM方式で暗号化して出力します（初期設定は暗号化OFF）。復元時は <code>.foyernote</code> 形式および従来の <code>.json</code> 形式に対応しています。</li>
+          <li><strong>CSV書き出し：</strong>BOM付きUTF-8形式（RFC 4180準拠）で出力します。発券番号・保管場所などのチケット秘匿項目は、初期設定では出力対象に含まれません（ユーザーが明示的に選択した場合のみ含まれます）。</li>
+        </ul>
+        <p>書き出したファイルはユーザーの管理下に置かれます。クラウドストレージや外部媒体へ保存する際の管理、および暗号化パスワードの保管はユーザーご自身の責任で行ってください。なお、設定したパスワードを紛失した場合、開発者側でファイルを復号・復旧することはできません。</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">05</span>端末権限および外部アプリとの連携</h2>
+        <p>本アプリは、位置情報・連絡先・カメラ・外部ストレージ全体へのアクセスといった特別な危険権限を要求しません。外部アプリやOS機能との連携は、すべてユーザーの明示的な操作があった場合のみ、Android標準の仕組みを通じて行われます。</p>
+        <ul>
+          <li><strong>写真の選択：</strong>Android標準の Photo Picker を使用し、ユーザーが選んだ写真のみを受け取ります。</li>
+          <li><strong>ファイルの保存・読み込み：</strong>Android標準の Storage Access Framework（SAF）を使用し、ユーザーが指定した場所のファイルのみを扱います。</li>
+          <li><strong>カレンダー登録：</strong>Androidの Intent 機能を用い、公演予定や発券開始日・入金期限をカレンダーアプリの登録画面へ引き渡します。チケットの発券番号や保管場所などの秘匿情報は引き渡し対象から常に除外されます。</li>
+          <li><strong>共有機能：</strong>OS標準の共有シートおよび FileProvider を使用し、ユーザーが選択した項目・写真のみを共有先アプリへ渡します。チケットの秘匿情報は共有対象から常に除外されます。</li>
+          <li><strong>AI貼り付け一括取り込み機能：</strong>本アプリから外部のAIサービスへデータを自動送信することはありません。ユーザーがプロンプトをクリップボードへコピーし、外部AIサービスの出力を手動で本アプリへ貼り付けることで動作します。外部AIサービスへ入力される内容の取り扱いについては、各サービス提供元のプライバシーポリシーをご確認ください。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">06</span>データの削除</h2>
+        <p>本アプリ内に保存されたデータは、アプリ内の削除操作、端末設定からの「ストレージを削除（データを消去）」、または本アプリのアンインストールによって端末から削除されます。ユーザー自身が端末外へ書き出したバックアップファイルやCSVファイルは、必要に応じてユーザーご自身で削除してください。</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">07</span>お子様のプライバシー</h2>
+        <p>本アプリは年齢を問わず、ユーザーから個人情報を一切収集しません。</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">08</span>プライバシーポリシーの変更</h2>
+        <p>法令の改正や本アプリの機能変更等に伴い、本ポリシーを改定する場合があります。重要な変更がある場合は、本ページ上の更新およびアプリのリリースノート等でお知らせします。</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">09</span>開発者情報・お問い合わせ</h2>
+        <p>本ポリシーおよび本アプリのプライバシーに関するお問い合わせは、以下の連絡先までお願いいたします。</p>
+        <dl class="info-list">
+          <div class="info-row">
+            <dt>アプリ名</dt>
+            <dd>FoyerNote</dd>
+          </div>
+          <div class="info-row">
+            <dt>パッケージ名</dt>
+            <dd><code>com.kalifutura.foyernote</code></dd>
+          </div>
+          <div class="info-row">
+            <dt>開発者</dt>
+            <dd>kalifutura</dd>
+          </div>
+          <div class="info-row">
+            <dt>お問い合わせ</dt>
+            <dd><a href="mailto:kalifuturaapps@gmail.com">kalifuturaapps@gmail.com</a></dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <main id="panel-en" class="lang-panel" lang="en">
+      <header class="doc-header">
+        <p class="doc-kicker">Document — 01</p>
+        <h1>Privacy Policy</h1>
+        <p class="doc-meta">Effective Date: December 26, 2026 / Last Updated: December 26, 2026</p>
+      </header>
+
+      <div class="summary">
+        <p>FoyerNote ("the App") is a fully offline journal and schedule manager for stage performances, musicals, concerts, and films. No account registration or sign-in is required. The App does not collect, transmit, or share any personal information, usage analytics, or user records with the developer or any third party.</p>
+      </div>
+
+      <section>
+        <h2><span class="sec-num">01</span>Overview — No Data Collection</h2>
+        <p>The developer (kalifutura) does not collect, access, store, or share any personal data, device identifiers, location data, crash logs, or usage statistics through the App.</p>
+        <ul>
+          <li>No user account, registration, or login is required.</li>
+          <li>No advertising SDKs, analytics services, or third-party tracking libraries are included.</li>
+          <li>The App does not transmit your records or settings to any external server.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">02</span>Data Stored Locally on Your Device</h2>
+        <p>All data you create or import in the App is stored solely in private local storage on your device. The developer has no access to this data.</p>
+        <ul>
+          <li><strong>Schedules and Journal Records:</strong> Performance titles, venues, dates and times, seat information, notes, and ticket details (such as pickup/collection numbers, deadlines, and storage locations) stored in the local database.</li>
+          <li><strong>Attached Photos:</strong> Images you select within the App, copied and kept in the App's local storage directory.</li>
+          <li><strong>Display Preferences:</strong> Theme colors, light/dark appearance settings, and thumbnail display preferences.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">03</span>OS Auto Backup and Device Transfer</h2>
+        <p>The App configures Android's system backup rules as follows:</p>
+        <ul>
+          <li><strong>Excluded from Cloud Auto Backup:</strong> Your performance record database and attached photos are excluded from automatic cloud backups (such as Google Drive Auto Backup).</li>
+          <li><strong>Device-to-Device Transfer:</strong> Direct device-to-device data transfer when migrating to a new device is permitted via Android's standard transfer mechanism.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">04</span>Manual Backup and CSV Export</h2>
+        <p>You may manually export and restore your local data at any time using the App's backup and export tools.</p>
+        <ul>
+          <li><strong>Dedicated Backup Format (<code>.foyernote</code>):</strong> Exports your records and master lists as GZIP-compressed UTF-8 JSON. You may optionally set a password during export; when enabled, the file is encrypted using AES-256-GCM with a key derived via PBKDF2WithHmacSHA256 (120,000 iterations). Encryption is disabled by default. Restoration supports both <code>.foyernote</code> and legacy <code>.json</code> files.</li>
+          <li><strong>CSV Export:</strong> Exports records in UTF-8 with BOM (RFC 4180 compliant). Sensitive ticket fields (such as collection/pickup codes and storage notes) are excluded by default and are included only if you explicitly opt in.</li>
+        </ul>
+        <p>Exported files are managed entirely by you. Please manage exported files and any backup passwords carefully; if you forget a backup password, the developer cannot recover or decrypt the file.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">05</span>Permissions and External App Interactions</h2>
+        <p>The App does not request sensitive runtime permissions such as location, contacts, camera, or broad external storage access. Interactions with Android system features and external apps occur only when initiated by you:</p>
+        <ul>
+          <li><strong>Photo Selection:</strong> Uses Android's standard Photo Picker so the App only receives images you explicitly select.</li>
+          <li><strong>File Export and Import:</strong> Uses Android's Storage Access Framework (SAF) to access only the specific file or location you choose.</li>
+          <li><strong>Calendar Integration:</strong> Uses Android Intents to pass event schedules, ticket release dates, or payment deadlines to your calendar app. Sensitive ticket fields (such as pickup/collection numbers and storage locations) are always excluded.</li>
+          <li><strong>Sharing:</strong> Uses Android's standard share sheet and FileProvider to share only the fields and photos you choose. Sensitive ticket fields are always excluded from shared content.</li>
+          <li><strong>AI Paste Batch Import:</strong> The App never sends data directly to any external AI service. It generates a text prompt that you manually copy, and imports results that you manually paste back into the App. Any information you choose to enter into an external AI service is subject to that service's own privacy policy.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">06</span>Data Deletion</h2>
+        <p>You can delete your data at any time using the in-app delete options, by clearing the App's storage in your device settings, or by uninstalling the App. Any backup or CSV files you previously exported outside the App must be deleted manually if no longer needed.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">07</span>Children's Privacy</h2>
+        <p>Because the App does not collect personal information from any user, it does not knowingly collect personal information from children of any age.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">08</span>Changes to This Privacy Policy</h2>
+        <p>This Privacy Policy may be updated to reflect changes in legal requirements or App functionality. Significant updates will be posted on this page with a revised "Last Updated" date and noted in App release notes when appropriate.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">09</span>Developer Information &amp; Contact</h2>
+        <p>If you have questions regarding this Privacy Policy or how the App handles your data, please contact the developer below.</p>
+        <dl class="info-list">
+          <div class="info-row">
+            <dt>App Name</dt>
+            <dd>FoyerNote</dd>
+          </div>
+          <div class="info-row">
+            <dt>Package Name</dt>
+            <dd><code>com.kalifutura.foyernote</code></dd>
+          </div>
+          <div class="info-row">
+            <dt>Developer</dt>
+            <dd>kalifutura</dd>
+          </div>
+          <div class="info-row">
+            <dt>Contact</dt>
+            <dd><a href="mailto:kalifuturaapps@gmail.com">kalifuturaapps@gmail.com</a></dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <span>FoyerNote — com.kalifutura.foyernote</span>
+      <span>&copy; 2026 kalifutura</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var panels = {
+        ja: document.getElementById("panel-ja"),
+        en: document.getElementById("panel-en")
+      };
+      var buttons = {
+        ja: document.getElementById("btn-ja"),
+        en: document.getElementById("btn-en")
+      };
+
+      function setLang(lang, updateHash) {
+        var target = lang === "en" ? "en" : "ja";
+        document.documentElement.lang = target;
+        panels.ja.classList.toggle("is-hidden", target !== "ja");
+        panels.en.classList.toggle("is-hidden", target !== "en");
+        buttons.ja.setAttribute("aria-pressed", String(target === "ja"));
+        buttons.en.setAttribute("aria-pressed", String(target === "en"));
+        document.title = target === "ja"
+          ? "プライバシーポリシー — FoyerNote"
+          : "Privacy Policy — FoyerNote";
+
+        if (updateHash && history.replaceState) {
+          history.replaceState(null, "", "#" + target);
+        }
+      }
+
+      buttons.ja.addEventListener("click", function () { setLang("ja", true); });
+      buttons.en.addEventListener("click", function () { setLang("en", true); });
+
+      var hash = window.location.hash.replace("#", "").toLowerCase();
+      if (hash === "ja" || hash === "en") {
+        setLang(hash, false);
+      } else {
+        var browserLang = (navigator.language || "ja").toLowerCase();
+        setLang(browserLang.indexOf("ja") === 0 ? "ja" : "en", false);
+      }
+    })();
+  </script>
+</body>
+</html>
